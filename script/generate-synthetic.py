@@ -2,7 +2,7 @@
 """Generate the synthetic CGM binary-encoding corpus, byte-exactly, and
 emit the expectations manifest alongside it.
 
-The framing mirrors `Cgm::Binary::Parser` in the claricle/cgm gem — the
+The framing mirrors `Cgm::Binary::Parser` in the eikogram/eikogram-cgm-ruby gem — the
 ISO/IEC 8632-3 rules the gem's specs pin octet by octet. The 16-bit
 header word carries the element class in bits 15 to 12, the identifier
 in bits 11 to 5, and the short-form parameter length in bits 4 to 0. A
@@ -164,7 +164,7 @@ def main() -> None:
         "schema": 1,
         "suite": "cgm-testsuite",
         "oracle": {
-            "engine": "claricle/cgm (Cgm::Binary::Parser)",
+            "engine": "eikogram/eikogram-cgm-ruby (Cgm::Binary::Parser)",
             "framing": "ISO/IEC 8632-3 element framing",
         },
         "fixtures": {},
