@@ -2,7 +2,7 @@
   "schema": 1,
   "suite": "cgm-testsuite",
   "oracle": {
-    "engine": "claricle/cgm (Cgm::Binary::Parser)",
+    "engine": "eikogram/eikogram-cgm-ruby (Cgm::Binary::Parser)",
     "framing": "ISO/IEC 8632-3 element framing"
   },
   "fixtures": {
