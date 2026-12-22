@@ -2,7 +2,7 @@
 
 The cross-platform, cross-language test suite for CGM metafiles (ISO/IEC
 8632), consumed by https://github.com/eikogram/eikogram-cgm-ruby[the cgm gem] (Ruby),
-https://github.com/eikogram/eikogram-cgm-rs[cgm-rs] (Rust), and any other
+https://github.com/eikogram/eikogram-cgm[cgm-rs] (Rust), and any other
 consumer, in any language, on any platform.
 
 One corpus, one expectations manifest, many implementations. The binary
